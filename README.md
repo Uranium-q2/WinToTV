@@ -4,11 +4,13 @@ Show your Windows 11 PC on a TV over your home network, with sound.
 
 ![WinToTV showing a PC screen on a TV](assets/screenshot.png)
 
+> **Test version.** The stream has been checked with a simulated TV, but playback on a real TV has not been confirmed yet.
+
 WinToTV is for TVs that Windows 11 can't find in its own **Cast** panel (Win+K, "No displays are available"). It doesn't need Miracast. It sends your screen through your normal home network to the media player built into the TV.
 
 ## Get started
 
-1. Download `WinToTV.exe` from [Releases](../../releases/latest). There is nothing to install.
+1. Download `WinToTV.exe` from [Releases](../../releases). There is nothing to install.
 2. Turn on the TV and connect it to the same network as your PC. Wi-Fi and cable both work.
 3. Open WinToTV, choose your TV and select **Show my screen**.
 4. If Windows Firewall or the TV asks for permission, choose **Allow**.
@@ -33,7 +35,7 @@ The app isn't code-signed, so Windows SmartScreen may warn you the first time yo
 
 ## Which TVs work
 
-The TV must be a DLNA media renderer that plays H.264 video. Many smart TVs are. WinToTV was developed with a Samsung RU7472 (2019).
+The TV must be a DLNA media renderer that plays H.264 video. Many smart TVs are. WinToTV finds a Samsung RU7472 (2019) correctly; playback on it is still to be confirmed.
 
 ## If it doesn't work
 
